@@ -38,12 +38,12 @@ HoangPham6337's GitHub Stats
 📅 **Account Age:** 5, 231 days  
 📦 **Repositories:** 36  
 🌟 **Stars:** 0  
-📌 **Commits (Last Year):** 1038  
-📌 **Commits (All-Time):** 1523  
-🔥 **Lines of Code Added:** 3832292  
-🔥 **Lines of Code Deleted:** 46800  
-🔥 **Net Lines of Code:** 3785492  
-_Last updated on 2025-02-10 00:19:57_  
+📌 **Commits (Last Year):** 1055  
+📌 **Commits (All-Time):** 1531  
+🔥 **Lines of Code Added:** 3832310  
+🔥 **Lines of Code Deleted:** 46869  
+🔥 **Net Lines of Code:** 3785441  
+_Last updated on 2025-02-10 00:17:10_  
 </td>
 </tr>
 </table>
