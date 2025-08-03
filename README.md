@@ -58,17 +58,17 @@ Every project I work on is a challenge to solve real-world problems with better,
 
 <h3>GitHub stats</h3>
 <ul>
-    <li><strong>Account Age:</strong> 6 years, 39 days</li>
+    <li><strong>Account Age:</strong> 6 years, 40 days</li>
     <li><strong>Repositories:</strong> 43</li>
     <li><strong>Stars:</strong> 2</li>
-    <li><strong>Commits (Last Year):</strong> 657</li>
-    <li><strong>Commits (All-time):</strong> 1969</li>
-    <li><strong>Lines of Code Added:</strong> 3598821</li>
-    <li><strong>Lines of Code Deleted:</strong> 274857</li>
+    <li><strong>Commits (Last Year):</strong> 658</li>
+    <li><strong>Commits (All-time):</strong> 1970</li>
+    <li><strong>Lines of Code Added:</strong> 3598819</li>
+    <li><strong>Lines of Code Deleted:</strong> 274855</li>
     <li><strong>Net Lines of Code:</strong> 3323964</li>
 </ul>
 
-<p><em>Last updated on 2025-08-02 00:34:00</em></p>
+<p><em>Last updated on 2025-08-03 00:33:41</em></p>
 
 </td>
 
