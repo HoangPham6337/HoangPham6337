@@ -63,6 +63,7 @@ def fetch_data_api(api_link: str, query: str, headers: dict[str, str], variables
 
 
 def fetch_repo_and_star() -> tuple[int, int] | tuple[None, None]:
+    """Counts what the profile page shows: public repositories of the user's own."""
     headers = {
         "Authorization": f"Bearer {USER_TOKEN}",
         "Content-Type": "application/json"
@@ -71,7 +72,7 @@ def fetch_repo_and_star() -> tuple[int, int] | tuple[None, None]:
     query = """
     query($login: String!, $cursor: String) {
       user(login: $login) {
-        repositories(first: 50, after: $cursor) {
+        repositories(first: 50, after: $cursor, privacy: PUBLIC, ownerAffiliations: OWNER) {
           totalCount
           edges {
             node {

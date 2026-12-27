@@ -37,8 +37,8 @@ I believe great software is not about writing more code. It is about writing the
               coding, music, The Witcher 3
 &nbsp;
 <b>On GitHub</b>     7 years, 186 days
-<b>Repositories</b>  50
-<b>Stars</b>         4
+<b>Repositories</b>  24
+<b>Stars</b>         2
 <b>Commits</b>       2,874
 <b>Past year</b>     457 contributions
 </pre>
