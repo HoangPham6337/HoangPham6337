@@ -1,126 +1,48 @@
-### 🚀 Optimizing the Digital World, One Line of Code at a Time
+# Phạm Xuân Hoàng
 
-I'm a software developer fascinated by performance, efficiency, and low-level computing. My journey began at 12 when I tried to fix a sluggish laptop—what started as simple tweaks led to a passion for operating systems, automation, and writing optimized code.
+**Software Developer** in Hanoi, Vietnam
 
-I believe software should be clean, resource-efficient, and powerful without unnecessary overhead. From AI-driven image processing to low-level system automation, I build tools that push performance limits while keeping things lightweight.
+[Portfolio](https://phamxuanhoang.id.vn) · [LinkedIn](https://www.linkedin.com/in/xuan-hoang-pham) · [Email](mailto:xuanhoangpham.work@gmail.com)
 
-Every project I work on is a challenge to solve real-world problems with better, faster, and smarter software—because innovation isn’t just about adding more, but making the most of what we have.
+## About me
 
-### 🧰 Languages and Tools
+My journey into tech started at 12, when I tried to fix a sluggish laptop. Then it was a long journey of trying to make the most out of it. What began as curiosity and frustration soon became a passion for optimization, automation and system design. I always strive to get the most out of the tech we already have.
 
-<p align="left">
-  <img alt="Linux" width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" />
-  <img alt="Windows" width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/windows11/windows11-original.svg" />
-  <img alt="Git" width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" />
-  <img alt="C" width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" />
-  <img alt="Python" width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-plain.svg" />
-  <img alt="Java" width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" />
-  <br>
-  <img alt="TypeScript" width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-plain.svg" />
-  <img alt="JavaScript" width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-plain.svg" />
-  <img alt="HTML" width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-plain.svg" />
-  <img alt="CSS" width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-plain.svg" />
-  <img alt="React" width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" />
-  <img alt="NodeJS" width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" />
-  <br>
-  <img alt="Jenkins" width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jenkins/jenkins-original.svg" />
-  <img alt="Docker" width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original-wordmark.svg" />
-  <img alt="Redis" width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redis/redis-original-wordmark.svg" />
-  <img alt="MongoDB" width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original-wordmark.svg" />
-  <img alt="PyTorch" width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytorch/pytorch-original.svg" />
-  <img alt="TensorFlow" width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tensorflow/tensorflow-original.svg" />
-</p>
+I believe great software is not about writing more code. It is about writing the right code: lightweight, extendable and maintainable.
 
-### 👤 HoangPham6337's GitHub Stats
+## Languages and tools
 
 <table>
-<tr>
-<td>
-<h3>Personal details</h3>
-<ul>
-    <li><strong>Username:</strong> PHAM Xuan Hoang</li>
-</ul>
-
-<h3>Hobbies</h3>
-<ul>
-    <li>Tweaking Operating Systems</li>
-    <li>Coding</li>
-    <li>Listening to music</li>
-    <li>The Witcher 3</li>
-</ul>
-
-<h3>Contacts</h3>
-<ul>
-    <li><strong>Email:</strong> <a href="mailto:xuanhoangpham.work@gmail.com">xuanhoangpham.work@gmail.com</a></li>
-    <li><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/xuan-hoang-pham">Hoang Pham Xuan</a></li>
-    <li><strong>Website:</strong> <a href="https://phamxuanhoang.id.vn">My Portfolio</a></li>
-</ul>
-
-<h3>GitHub stats</h3>
-<ul>
-    <li><strong>Account Age:</strong> 7 years, 186 days</li>
-    <li><strong>Repositories:</strong> 50</li>
-    <li><strong>Stars:</strong> 4</li>
-    <li><strong>Commits (Last Year):</strong> 457</li>
-    <li><strong>Commits (All-time):</strong> 2874</li>
-    <li><strong>Lines of Code Added:</strong> 7411162</li>
-    <li><strong>Lines of Code Deleted:</strong> 4179770</li>
-    <li><strong>Net Lines of Code:</strong> 3231392</li>
-</ul>
-
-<p><em>Last updated on 2026-12-27 10:21:06</em></p>
-
-</td>
-
-<td>
-                                                                        
-                                                                        
-                                                                        
-                                                                        
-                                                                    
-                                                                    
-                                                                    
-                          ...::--=====--:..                         
-                        .:==:::::::::::::-=:. ............          
-                     ..-=:::::::::::---=======---::::::::-=-..      
-                     .=:::---======--::::::::::::::::-:::::-=.      
-                 ....+====--:::::::::::-::::::-:::::--::::::=:      
-               .:-=-::::::::::::-:::::::::---------:-:::::::=.      
-          ..:==::-::::::--::::--=++++=========+------=-::::=..      
-       ..:=-:-::::::::::-=++================---+---::::::-=.        
-       .=-:::::::::-=++=============--------==:::=-:::-=-..         
-       .+:::::::=+======+-.....-=----------+:......+-:.             
-       ..=-::::::::=---+........:=----------...:==:-: .-:..         
-          ..---:...----=...=**=..+---------=.......=. :+.:-.        
-                 ..----+:.......-=----=-=---=.....-...+:...-        
-                 .=-----==.....=--------------====:..--...::        
-                 .=---------=====++====-----::---=:.:+. .:-.        
-                .:-------------::::::::::::::::--=..=.  .-.         
-                .--=-----------::::::::::::::::-+..==.  .-.         
-                .==-----------:::::::::::::::::-===*:   ..:-::.     
-                .===--------=+=+-:::::::::::::-+==++.    .=+++.     
-                .==--------==-===:::::::::::::--.-=..   .:++++-.    
-                .=-----------==::::::::::::::--=.-..    .+++++=.    
-                .-------------:::::::::::::::-=++=:.    ...-++:.    
-                 .==------+=+++=::::::::::::-----=-.       -++-.    
-                 ...===-------==-:::::--==::-====:..       :....    
-                      ..:-===- ........                             
-                                                                    
-                                                                    
-                                                                    
-     ___  ___  ________  ________ ________  ________   ________     
-     |\  \|\  \|\   __  \|\   ____\_____  \|\_____  \ |\_____  \   
-     \ \  \\  \ \  \|\  \ \  \___\|____|\ /\|____|\ /_ \|___/  /|  
-      \ \   __  \ \   ____\ \  \____    \|\  \    \|\  \    /  / /  
-       \ \  \ \  \ \  \___|\ \  ___  \ __\_\  \  __\_\  \  /  / /   
-        \ \__\ \__\ \__\    \ \_______\_______\|\_______\/__/ /    
-         \|__|\|__|\|__|     \|_______\|_______|\|_______||__|/     
-                                                                    
-                                                                    
-                                                                    
-                                                                    
-</td>
-
-</tr>
+<tr><th align="left">Languages</th><td><img src="icons/java.svg" width="20" height="20" align="absmiddle" alt="">&nbsp;Java &nbsp; <img src="icons/python.svg" width="20" height="20" align="absmiddle" alt="">&nbsp;Python &nbsp; <img src="icons/c.svg" width="20" height="20" align="absmiddle" alt="">&nbsp;C &nbsp; <img src="icons/javascript.svg" width="20" height="20" align="absmiddle" alt="">&nbsp;JavaScript &nbsp; <img src="icons/typescript.svg" width="20" height="20" align="absmiddle" alt="">&nbsp;TypeScript &nbsp; <picture><source media="(prefers-color-scheme: dark)" srcset="icons/bash-dark.svg"><img src="icons/bash.svg" width="20" height="20" align="absmiddle" alt=""></picture>&nbsp;Bash</td></tr>
+<tr><th align="left">Frontend</th><td><img src="icons/svelte.svg" width="20" height="20" align="absmiddle" alt="">&nbsp;Svelte &nbsp; <img src="icons/vue.svg" width="20" height="20" align="absmiddle" alt="">&nbsp;Vue &nbsp; <img src="icons/react.svg" width="20" height="20" align="absmiddle" alt="">&nbsp;React</td></tr>
+<tr><th align="left">Backend</th><td><img src="icons/quarkus.svg" width="20" height="20" align="absmiddle" alt="">&nbsp;Quarkus &nbsp; <picture><source media="(prefers-color-scheme: dark)" srcset="icons/kafka-dark.svg"><img src="icons/kafka.svg" width="20" height="20" align="absmiddle" alt=""></picture>&nbsp;Kafka &nbsp; <img src="icons/oauth.svg" width="20" height="20" align="absmiddle" alt="">&nbsp;OAuth&nbsp;2.0 &nbsp; <picture><source media="(prefers-color-scheme: dark)" srcset="icons/keycloak-dark.svg"><img src="icons/keycloak.svg" width="20" height="20" align="absmiddle" alt=""></picture>&nbsp;Keycloak &nbsp; <img src="icons/nodejs.svg" width="20" height="20" align="absmiddle" alt="">&nbsp;Node.js</td></tr>
+<tr><th align="left">Data and ML</th><td><picture><source media="(prefers-color-scheme: dark)" srcset="icons/postgresql-dark.svg"><img src="icons/postgresql.svg" width="20" height="20" align="absmiddle" alt=""></picture>&nbsp;PostgreSQL &nbsp; <picture><source media="(prefers-color-scheme: dark)" srcset="icons/mysql-dark.svg"><img src="icons/mysql.svg" width="20" height="20" align="absmiddle" alt=""></picture>&nbsp;MySQL &nbsp; <picture><source media="(prefers-color-scheme: dark)" srcset="icons/redis-dark.svg"><img src="icons/redis.svg" width="20" height="20" align="absmiddle" alt=""></picture>&nbsp;Redis &nbsp; <img src="icons/mongodb.svg" width="20" height="20" align="absmiddle" alt="">&nbsp;MongoDB &nbsp; <img src="icons/pytorch.svg" width="20" height="20" align="absmiddle" alt="">&nbsp;PyTorch &nbsp; <img src="icons/tensorflow.svg" width="20" height="20" align="absmiddle" alt="">&nbsp;TensorFlow</td></tr>
+<tr><th align="left">DevOps</th><td><img src="icons/linux.svg" width="20" height="20" align="absmiddle" alt="">&nbsp;Linux &nbsp; <img src="icons/docker.svg" width="20" height="20" align="absmiddle" alt="">&nbsp;Docker &nbsp; <img src="icons/jenkins.svg" width="20" height="20" align="absmiddle" alt="">&nbsp;Jenkins &nbsp; <img src="icons/git.svg" width="20" height="20" align="absmiddle" alt="">&nbsp;Git &nbsp; <img src="icons/gitlabci.svg" width="20" height="20" align="absmiddle" alt="">&nbsp;GitLab&nbsp;CI &nbsp; <img src="icons/githubactions.svg" width="20" height="20" align="absmiddle" alt="">&nbsp;GitHub&nbsp;Actions &nbsp; <img src="icons/nginx.svg" width="20" height="20" align="absmiddle" alt="">&nbsp;Nginx</td></tr>
 </table>
-<p>This README is updated automatically by Jenkins.</p>
+
+## GitHub stats
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="avatar-dark.svg"><img src="avatar-light.svg" width="400" align="left" alt="My avatar in ASCII art: a frog in a straw hat, fishing"></picture>
+
+<pre>
+<b>hoangpham6337@github</b>
+────────────────────
+<b>Role</b>          Software Developer
+<b>City</b>          Hanoi, Vietnam
+<b>Focus</b>         Operating systems, DevOps,
+              software optimization,
+              applied AI/ML
+<b>OS</b>            Arch Linux
+<b>Hobbies</b>       Tweaking operating systems,
+              coding, music, The Witcher 3
+&nbsp;
+<b>On GitHub</b>     7 years, 186 days
+<b>Repositories</b>  50
+<b>Stars</b>         4
+<b>Commits</b>       2,874
+<b>Past year</b>     457 contributions
+</pre>
+
+<br clear="all">
+
+<sub>Updated by Jenkins on 2026-12-27.</sub>
