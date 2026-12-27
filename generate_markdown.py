@@ -9,13 +9,11 @@ from get_user_data import (
 )
 from image_to_ascii import convert_picture_to_ascii
 from calculate_age import (
-    calculate_account_age,
-    calculate_my_age
+    calculate_account_age
 )
 
 USER_TOKEN = os.environ['GITHUB_TOKEN']
 USERNAME = os.environ['USER_NAME']
-BIRTHDAY = os.environ['BIRTHDAY']
 
 
 if not USER_TOKEN:
@@ -23,9 +21,6 @@ if not USER_TOKEN:
 
 if not USERNAME:
     raise ValueError("❌ Error: Missing required environment variables `USER_NAME`.")
-
-if not BIRTHDAY:
-    raise ValueError("❌ Error: Missing required environment variables `BIRTHDAY`.")
 
 GITHUB_API_USER = "https://api.github.com/users/"
 GITHUB_API_GRAPHQL = "https://api.github.com/graphql"
@@ -88,7 +83,6 @@ Every project I work on is a challenge to solve real-world problems with better,
 <h3>Personal details</h3>
 <ul>
     <li><strong>Username:</strong> PHAM Xuan Hoang</li>
-    <li><strong>Age:</strong> {calculate_my_age(BIRTHDAY)["years"]} years, {calculate_my_age(BIRTHDAY)["days"]} days</li>
 </ul>
 
 <h3>Hobbies</h3>

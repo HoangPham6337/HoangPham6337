@@ -28,12 +28,5 @@ def calculate_account_age(username: str) -> Dict[str, int]:
     now = datetime.now()
     return calculate_time_difference(now, date_created)
 
-def calculate_my_age(birthday: str) -> Dict[str, int]:
-    date_born = datetime.strptime(birthday, "%d %B, %Y")
-    now = datetime.now()
-    return calculate_time_difference(now, date_born)
-
-
 if __name__ == "__main__":
     print(calculate_account_age(user))
-    print(calculate_my_age("removed"))

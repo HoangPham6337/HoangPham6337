@@ -3,7 +3,6 @@ pipeline {
     environment {
         TOKEN = credentials('github-token-id')
         GITHUB_TOKEN = credentials('github-token')
-        BIRTHDAY = credentials('birthday')
         USER_NAME = "hoangpham6337"
     }
     stages {
