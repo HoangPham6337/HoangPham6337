@@ -95,9 +95,9 @@ Every project I work on is a challenge to solve real-world problems with better,
 
 <h3>Contacts</h3>
 <ul>
-    <li><strong>Email:</strong> <a href="mailto:hoangphamat0407@gmail.com">hoangphamat0407@gmail.com</a></li>
+    <li><strong>Email:</strong> <a href="mailto:xuanhoangpham.work@gmail.com">xuanhoangpham.work@gmail.com</a></li>
     <li><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/xuan-hoang-pham">Hoang Pham Xuan</a></li>
-    <li><strong>Website:</strong> <a href="https://hoangpham6337.github.io/portfolio/">My Portfolio</a></li>
+    <li><strong>Website:</strong> <a href="https://phamxuanhoang.id.vn">My Portfolio</a></li>
 </ul>
 
 <h3>GitHub stats</h3>
