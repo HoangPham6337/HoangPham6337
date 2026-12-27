@@ -1,6 +1,6 @@
-"""Draws avatar.jpg as coloured ASCII art. Run by hand when the avatar changes:
+"""Draws laptop.png as coloured ASCII art. Run by hand when the picture changes:
 
-    pip install pillow && python ascii_avatar.py
+    pip install pillow && python ascii_art.py
 
 GitHub shows no colours in text, so the characters go into two SVG files, for its light and dark
 themes. Jenkins does not run this.
@@ -112,7 +112,7 @@ def to_svg(rows, dark_theme):
 
 
 if __name__ == "__main__":
-    art = draw("avatar.jpg")
+    art = draw("laptop.png")
     for name, dark_theme in (("light", False), ("dark", True)):
-        with open(f"avatar-{name}.svg", "w", encoding="utf-8") as file:
+        with open(f"laptop-{name}.svg", "w", encoding="utf-8") as file:
             file.write(to_svg(art, dark_theme))

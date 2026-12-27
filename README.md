@@ -22,7 +22,7 @@ I believe great software is not about writing more code. It is about writing the
 
 ## GitHub stats
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="avatar-dark.svg"><img src="avatar-light.svg" width="400" align="left" alt="My avatar in ASCII art: a frog in a straw hat, fishing"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="laptop-dark.svg"><img src="laptop-light.svg" width="400" align="left" alt="A laptop in ASCII art, with a prompt on its screen"></picture>
 
 <pre>
 <b>hoangpham6337@github</b>
